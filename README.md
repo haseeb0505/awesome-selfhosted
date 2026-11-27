@@ -1994,7 +1994,7 @@ _Related: [Software Development - Low Code](#software-development---low-code)_
 - [Lowdefy](https://www.lowdefy.com/) - Build internal tools, BI dashboards, admin panels, CRUD apps and workflows in minutes using YAML / JSON. ([Source Code](https://github.com/lowdefy/lowdefy)) `Apache-2.0` `Nodejs/Docker`
 - [RapidForge](https://rapidforge.io/) - Lightweight platform for building webhooks, scheduled tasks and pages. Implement your logic with Bash or Lua. ([Source Code](https://github.com/rapidforge-io/rapidforge)) `Apache-2.0` `Go/Nodejs`
 - [RStudio Server](https://www.rstudio.com/products/rstudio/#Server) - Web browser based IDE for R. ([Source Code](https://github.com/rstudio/rstudio)) `AGPL-3.0` `Java/C++`
-
+- [DevOpsKit](https://devopskit.tools) - 100% client-side suite of 17 Cloud FinOps, AI/LLM API cost, vLLM GPU sizing, and Kubernetes Karpenter calculators. ([Source Code](https://github.com/haseeb0505/devopskit)) `MIT` `Nodejs/Docker`
 
 ### Software Development - Localization
 
